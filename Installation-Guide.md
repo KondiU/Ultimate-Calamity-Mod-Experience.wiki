@@ -1,5 +1,3 @@
-# 👹 ULTIMATE CALAMITY EXPERIENCE - INSTALLATION GUIDE
-
 ## PART 1 - DOWNLOADING
 1. Go to https://steamcommunity.com/sharedfiles/filedetails/?id=2825469169 (Part 1 - Resource Packs)
 2. Click the `Subscribe to all` button
