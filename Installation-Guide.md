@@ -5,7 +5,7 @@
 2. Click the `Subscribe to all` button
 3. Go to https://steamcommunity.com/sharedfiles/filedetails/?id=2825496921 (Part 2 - Mods)
 4. Click the `Subscribe to all` button
-5. Download `UCEModPack.zip` file from this link: asdasdasadsadasdsadsaasadsasdads
+5. Download [`UCEModPack.zip`](https://github.com/KondiU/Ultimate-Calamity-Mod-Experience/releases/latest)
 
 ## PART 2 - ENABLING THE RESOURCE PACKS
 6. Open tModLoader
