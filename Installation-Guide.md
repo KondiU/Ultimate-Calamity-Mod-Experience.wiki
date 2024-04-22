@@ -1,19 +1,25 @@
-## PART 1 - DOWNLOADING
-1. Go to https://steamcommunity.com/sharedfiles/filedetails/?id=2825469169 (Part 1 - Resource Packs)
-2. Click the `Subscribe to all` button
-3. Go to https://steamcommunity.com/sharedfiles/filedetails/?id=2825496921 (Part 2 - Mods)
-4. Click the `Subscribe to all` button
-5. Download [`UCEModPack.zip`](https://github.com/KondiU/Ultimate-Calamity-Mod-Experience/releases/latest)
+# PART 1 - MODS
+1. Open ["**Ultimate Calamity Experience - Mods [1/3]**"](https://steamcommunity.com/sharedfiles/filedetails/?id=2825496921)
+2. Click "**Subscribe to all**" button
+3. Download the latest version of ["**Ultimate Calamity Experience - Configs**"](https://github.com/KondiU/Ultimate-Calamity-Mod-Experience/releases/latest)
+4. Extract the downloaded .zip in _C:\Users\Username\Documents\My Games\Terraria_ and click "**Replace the files in the destination**" if you get a popup message about it
+5. Launch tModLoader
+6. Go to _Workshop/Mod Packs_
+7. Find "**UCE**" and click "**Enable only this list**"
 
-## PART 2 - ENABLING THE RESOURCE PACKS
-6. Open tModLoader
-7. Go to `Workshop` ➜ `Use Resource Packs`
-8. Click the `Enable` button on Resource Packs included in Part 1 of the collection & set the load order on the right side to match the order from Steam Workshop collection (Part 1 - Resource Packs)
+# PART 2 - RESOURCE PACKS
+1. Open ["**Ultimate Calamity Experience - Resource Packs [2/3]**"](https://steamcommunity.com/sharedfiles/filedetails/?id=2825469169)
+2. Click "**Subscribe to all**" button
+3. Launch tModLoader
+4. Go to _Workshop/Use Resource Packs_
+5. Click "**Enable**" on all of the Resource Packs included in the collection 
+6. Order all of the Resource Packs in the exact same way to how they are in the collection using "**Move Backwards**" and "**Move Frontwards**" buttons
 
-## PART 3 - ENABLING THE MOD PACK
-9. Open tModLoader
-10. Go to `Workshop` ➜ `Mod Packs`
-11. Click on `Open Mod Pack Folder`
-12. Place the `UCEModPack.zip` file inside the opened "ModPacks" folder
-13. Unzip the `UCEModPack.zip` file 
-14. You should now have 2 new Mod Packs in-game: `UCE` and `UCE-InfernumMode`. Depending on whether you want to play classic Calamity or Infernum Mode, click the `Enable only this list` button on one of the Mod Packs.
+# PART 3 - ADDONS*
+1. Open ["**Ultimate Calamity Experience - Addons [3/3]**"](https://steamcommunity.com/sharedfiles/filedetails/?id=3228914854)
+2. Click "**Subscribe**" button next to the Mod you want
+3. Launch tModLoader
+4. Go to _Workshop/Manage Mods_
+5. Click on Mods you subscribed
+
+_*This part is optional and is not required for proper work of the pack._
